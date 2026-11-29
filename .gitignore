@@ -1,6 +1,7 @@
 .env
+.vscode/
+.ipynb_checkpoints/
 __pycache__/
 *.pyc
 models/
 *.csv
-.ipynb_checkpoints/
